@@ -698,3 +698,5 @@ These points are important for realistic deployment expectations.
 ## License
 
 No license file is included in this repository. Treat the project as proprietary unless the owner adds an explicit license.
+#   D A T A - s e c u r i t y - u s i n g - A I - a n d - B l o c k - c h a i n  
+ 
